@@ -811,6 +811,17 @@ p {
   padding: 9px;
 }
 
+.phone-icon-ig {
+  background: linear-gradient(135deg, #f3e8da, #ead4c4);
+  color: var(--gold-500);
+  border: 1px solid rgba(196, 162, 101, 0.35);
+  padding: 9px;
+}
+
+.phone-item-ig:hover {
+  border-color: var(--gold-400);
+}
+
 .phone-action {
   margin-left: auto;
   font-size: 0.82rem;
